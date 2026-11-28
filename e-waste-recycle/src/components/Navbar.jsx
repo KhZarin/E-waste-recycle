@@ -36,6 +36,7 @@ function Navbar() {
                 <Link to="/my-submissions">My Submissions</Link>
                 <Link to="/credits">Green Credits</Link>
                 <Link to="/achievements">Achievements</Link>
+                <Link to="/impact">Impact</Link>
               </>
             )}
 

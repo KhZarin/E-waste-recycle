@@ -1,0 +1,169 @@
+.imp-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.imp-container h2 {
+  color: #1b5e20;
+}
+
+.imp-hint {
+  color: #555;
+  font-size: 14px;
+}
+
+.imp-error {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 10px;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+
+.imp-empty {
+  background-color: #fff8e1;
+  border: 1px solid #ffe0b2;
+  color: #e65100;
+  padding: 16px;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.imp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.imp-card {
+  background-color: #f1f8e9;
+  border: 1px solid #c8e6c9;
+  border-radius: 8px;
+  padding: 18px;
+  text-align: center;
+}
+
+.imp-card .imp-label {
+  font-size: 13px;
+  color: #555;
+}
+
+.imp-card .imp-number {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1b5e20;
+  margin-top: 6px;
+}
+
+.imp-card .imp-sub {
+  font-size: 12px;
+  color: #777;
+  margin-top: 4px;
+}
+
+.imp-section {
+  margin-top: 30px;
+}
+
+.imp-section h3 {
+  color: #1b5e20;
+}
+
+.imp-table-wrapper {
+  overflow-x: auto;
+}
+
+.imp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.imp-table th {
+  background-color: #1b5e20;
+  color: white;
+  text-align: left;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.imp-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+}
+
+.imp-table tr:hover td {
+  background-color: #f9fbe7;
+}
+
+.imp-capitalize {
+  text-transform: capitalize;
+}
+
+.imp-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #777;
+}
+
+.imp-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: flex-end;
+  padding: 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.imp-field {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: bold;
+  gap: 4px;
+}
+
+.imp-field select,
+.imp-field input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 180px;
+}
+
+.imp-form button {
+  padding: 11px 22px;
+  background-color: #1b5e20;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.imp-form button:hover {
+  background-color: #2e7d32;
+}
+
+.imp-form button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.imp-preview {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: #e3f2fd;
+  border: 1px solid #bbdefb;
+  border-radius: 8px;
+}
+
+.imp-preview p {
+  margin: 0 0 10px 0;
+  font-size: 15px;
+}
