@@ -15,6 +15,7 @@ import MySubmissions from './pages/MySubmissions';
 import ReviewSubmissions from './pages/ReviewSubmissions';
 import Achievements from './pages/Achievements';
 import Assistant from './pages/Assistant';
+import Impact from './pages/Impact';
 
 function App() {
   return (
@@ -112,6 +113,15 @@ function App() {
           element={
             <ProtectedRoute roles={['user']}>
               <Achievements />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/impact"
+          element={
+            <ProtectedRoute roles={['user']}>
+              <Impact />
             </ProtectedRoute>
           }
         />
