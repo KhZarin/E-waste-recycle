@@ -10,6 +10,7 @@ const submissionRoutes = require('./routes/submissionRoutes');
 const achievementRoutes = require('./routes/achievementRoutes');
 const assistantRoutes = require('./routes/assistantRoutes');
 const impactRoutes = require('./routes/impactRoutes');
+const dashboardRoutes = require('./routes/dashboardRoutes');
 
 const app = express();
 
@@ -48,6 +49,7 @@ app.use('/api/submissions', submissionRoutes);
 app.use('/api/achievements', achievementRoutes);
 app.use('/api/assistant', assistantRoutes);
 app.use('/api/impact', impactRoutes);
+app.use('/api/dashboard', dashboardRoutes);
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
